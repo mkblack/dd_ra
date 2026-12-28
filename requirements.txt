@@ -1,0 +1,8 @@
+eventlet
+flask
+flask-socketio
+numpy
+pandas
+pyrtlsdr
+scipy
+skyfield
